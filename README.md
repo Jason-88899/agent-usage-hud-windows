@@ -12,7 +12,7 @@ The HUD does not send prompts or make inference requests. It reads local agent d
 
 ## Quick start
 
-1. Install Python 3.11 or later on Windows 11. Download and extract the repository with **Code �� Download ZIP**, then open PowerShell in the extracted folder.
+1. Install Python 3.11 or later on Windows 11. Download and extract the repository with **Code → Download ZIP**, then open PowerShell in the extracted folder.
 2. Create a virtual environment and install the dependencies.
 
    ```powershell
@@ -22,9 +22,9 @@ The HUD does not send prompts or make inference requests. It reads local agent d
 
 3. Double-click `start_hud.vbs`. Hover over an agent icon for details. Right-click the HUD or tray icon for **Refresh Now**, **Settings**, or **Quit**.
 
-## �����÷�
+## 中文用法
 
-����һ�����ڲ鿴 Codex��Antigravity �� DeepSeek Harness ������ Windows 11 ������С��������ؽ�ѹ������ĿĿ¼������������������˫�� `start_hud.vbs`����ͣ�鿴���飬�Ҽ���ˢ�»�������á�Codex �������ٷֱȱ�ʾ **5 Сʱ���ڵ�ʣ�����**��ʵʱ��ѯ������ʱ��HUD ����������Ч�Ľ��ڻỰ���ա�
+这是一个用于查看 Codex、Antigravity 和 DeepSeek Harness 用量的 Windows 11 任务栏小组件。下载解压后，在项目目录运行上面的两行命令，再双击 `start_hud.vbs`。悬停查看详情，右键可刷新或调整设置。Codex 任务栏百分比表示 **5 小时窗口的剩余配额**。实时查询不可用时，HUD 仅采用仍有效的近期会话快照。
 
 ## Credits
 
