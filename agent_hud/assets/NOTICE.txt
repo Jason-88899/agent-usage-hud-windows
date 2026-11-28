@@ -1,0 +1,11 @@
+Third-Party Assets Notice
+
+The ChatGPT, Antigravity, and DeepSeek PNGs were taken from
+https://github.com/jazzenchen/agent-hud-open, whose upstream brand-asset
+documentation credits Lobe Icons (@lobehub/icons-static-png).
+The Lobe Icons MIT license is included in LICENSE.lobe-icons.txt.
+Brand marks are the property of their respective owners.
+
+The bot animation and rendering logic in agent_hud/ui/bot_engine.py
+was adapted from jazzenchen/agent-hud-open. See LICENSES/Apache-2.0.txt
+at the repository root for the upstream Apache License 2.0.

@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+auth.json
+config.json
+*.sqlite*
+*.jsonl
+*.jsonl.zst
+*.jsonl.zstd
+*.log
+hud-quota-backup-*/
+screenshots/
